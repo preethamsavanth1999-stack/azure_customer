@@ -1,0 +1,2002 @@
+[
+  {
+    "customer_id": "C0001",
+    "customer_name": "Aarav Sharma",
+    "email": "customer0001@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-02",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0002",
+    "customer_name": "Diya Rao",
+    "email": "customer0002@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-03",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0003",
+    "customer_name": "Rohan Patel",
+    "email": "customer0003@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-04",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0004",
+    "customer_name": "Ananya Nair",
+    "email": "customer0004@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-05",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0005",
+    "customer_name": "Vikram Singh",
+    "email": "customer0005@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-06",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0006",
+    "customer_name": "Meera Iyer",
+    "email": "customer0006@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-07",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0007",
+    "customer_name": "Kabir Kumar",
+    "email": "customer0007@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-08",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0008",
+    "customer_name": "Priya Das",
+    "email": "customer0008@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-09",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0009",
+    "customer_name": "Arjun Mehta",
+    "email": "customer0009@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-10",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0010",
+    "customer_name": "Sneha Sharma",
+    "email": "customer0010@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-11",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0011",
+    "customer_name": "Aarav Rao",
+    "email": "customer0011@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-12",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0012",
+    "customer_name": "Diya Patel",
+    "email": "customer0012@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-13",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0013",
+    "customer_name": "Rohan Nair",
+    "email": "customer0013@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-14",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0014",
+    "customer_name": "Ananya Singh",
+    "email": "customer0014@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-15",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0015",
+    "customer_name": "Vikram Iyer",
+    "email": "customer0015@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-16",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0016",
+    "customer_name": "Meera Kumar",
+    "email": "customer0016@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-17",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0017",
+    "customer_name": "Kabir Das",
+    "email": "customer0017@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-18",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0018",
+    "customer_name": "Priya Mehta",
+    "email": "customer0018@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-19",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0019",
+    "customer_name": "Arjun Joshi",
+    "email": "customer0019@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-20",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0020",
+    "customer_name": "Sneha Rao",
+    "email": "customer0020@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-21",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0021",
+    "customer_name": "Aarav Patel",
+    "email": "customer0021@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-22",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0022",
+    "customer_name": "Diya Nair",
+    "email": "customer0022@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-23",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0023",
+    "customer_name": "Rohan Singh",
+    "email": "customer0023@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-24",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0024",
+    "customer_name": "Ananya Iyer",
+    "email": "customer0024@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-25",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0025",
+    "customer_name": "Vikram Kumar",
+    "email": "customer0025@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-26",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0026",
+    "customer_name": "Meera Das",
+    "email": "customer0026@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-27",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0027",
+    "customer_name": "Kabir Mehta",
+    "email": "customer0027@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-28",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0028",
+    "customer_name": "Priya Joshi",
+    "email": "customer0028@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-01",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0029",
+    "customer_name": "Arjun Sharma",
+    "email": "customer0029@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-02",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0030",
+    "customer_name": "Sneha Patel",
+    "email": "customer0030@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-03",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0031",
+    "customer_name": "Aarav Nair",
+    "email": "customer0031@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-04",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0032",
+    "customer_name": "Diya Singh",
+    "email": "customer0032@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-05",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0033",
+    "customer_name": "Rohan Iyer",
+    "email": "customer0033@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-06",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0034",
+    "customer_name": "Ananya Kumar",
+    "email": "customer0034@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-07",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0035",
+    "customer_name": "Vikram Das",
+    "email": "customer0035@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-08",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0036",
+    "customer_name": "Meera Mehta",
+    "email": "customer0036@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-09",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0037",
+    "customer_name": "Kabir Joshi",
+    "email": "customer0037@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-10",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0038",
+    "customer_name": "Priya Sharma",
+    "email": "customer0038@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-11",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0039",
+    "customer_name": "Arjun Rao",
+    "email": "customer0039@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-12",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0040",
+    "customer_name": "Sneha Nair",
+    "email": "customer0040@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-13",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0041",
+    "customer_name": "Aarav Singh",
+    "email": "customer0041@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-14",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0042",
+    "customer_name": "Diya Iyer",
+    "email": "customer0042@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-15",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0043",
+    "customer_name": "Rohan Kumar",
+    "email": "customer0043@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-16",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0044",
+    "customer_name": "Ananya Das",
+    "email": "customer0044@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-17",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0045",
+    "customer_name": "Vikram Mehta",
+    "email": "customer0045@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-18",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0046",
+    "customer_name": "Meera Joshi",
+    "email": "customer0046@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-19",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0047",
+    "customer_name": "Kabir Sharma",
+    "email": "customer0047@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-20",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0048",
+    "customer_name": "Priya Rao",
+    "email": "customer0048@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-21",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0049",
+    "customer_name": "Arjun Patel",
+    "email": "customer0049@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-22",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0050",
+    "customer_name": "Sneha Singh",
+    "email": "customer0050@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-23",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0051",
+    "customer_name": "Aarav Iyer",
+    "email": "customer0051@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-24",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0052",
+    "customer_name": "Diya Kumar",
+    "email": "customer0052@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-25",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0053",
+    "customer_name": "Rohan Das",
+    "email": "customer0053@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-26",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0054",
+    "customer_name": "Ananya Mehta",
+    "email": "customer0054@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-27",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0055",
+    "customer_name": "Vikram Joshi",
+    "email": "customer0055@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-28",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0056",
+    "customer_name": "Meera Sharma",
+    "email": "customer0056@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-01",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0057",
+    "customer_name": "Kabir Rao",
+    "email": "customer0057@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-02",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0058",
+    "customer_name": "Priya Patel",
+    "email": "customer0058@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-03",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0059",
+    "customer_name": "Arjun Nair",
+    "email": "customer0059@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-04",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0060",
+    "customer_name": "Sneha Iyer",
+    "email": "customer0060@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-05",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0061",
+    "customer_name": "Aarav Kumar",
+    "email": "customer0061@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-06",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0062",
+    "customer_name": "Diya Das",
+    "email": "customer0062@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-07",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0063",
+    "customer_name": "Rohan Mehta",
+    "email": "customer0063@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-08",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0064",
+    "customer_name": "Ananya Joshi",
+    "email": "customer0064@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-09",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0065",
+    "customer_name": "Vikram Sharma",
+    "email": "customer0065@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-10",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0066",
+    "customer_name": "Meera Rao",
+    "email": "customer0066@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-11",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0067",
+    "customer_name": "Kabir Patel",
+    "email": "customer0067@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-12",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0068",
+    "customer_name": "Priya Nair",
+    "email": "customer0068@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-13",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0069",
+    "customer_name": "Arjun Singh",
+    "email": "customer0069@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-14",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0070",
+    "customer_name": "Sneha Kumar",
+    "email": "customer0070@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-15",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0071",
+    "customer_name": "Aarav Das",
+    "email": "customer0071@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-16",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0072",
+    "customer_name": "Diya Mehta",
+    "email": "customer0072@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-17",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0073",
+    "customer_name": "Rohan Joshi",
+    "email": "customer0073@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-18",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0074",
+    "customer_name": "Ananya Sharma",
+    "email": "customer0074@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-19",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0075",
+    "customer_name": "Vikram Rao",
+    "email": "customer0075@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-20",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0076",
+    "customer_name": "Meera Patel",
+    "email": "customer0076@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-21",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0077",
+    "customer_name": "Kabir Nair",
+    "email": "customer0077@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-22",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0078",
+    "customer_name": "Priya Singh",
+    "email": "customer0078@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-23",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0079",
+    "customer_name": "Arjun Iyer",
+    "email": "customer0079@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-24",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0080",
+    "customer_name": "Sneha Das",
+    "email": "customer0080@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-25",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0081",
+    "customer_name": "Aarav Mehta",
+    "email": "customer0081@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-26",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0082",
+    "customer_name": "Diya Joshi",
+    "email": "customer0082@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-27",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0083",
+    "customer_name": "Rohan Sharma",
+    "email": "customer0083@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-28",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0084",
+    "customer_name": "Ananya Rao",
+    "email": "customer0084@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-01",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0085",
+    "customer_name": "Vikram Patel",
+    "email": "customer0085@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-02",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0086",
+    "customer_name": "Meera Nair",
+    "email": "customer0086@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-03",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0087",
+    "customer_name": "Kabir Singh",
+    "email": "customer0087@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-04",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0088",
+    "customer_name": "Priya Iyer",
+    "email": "customer0088@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-05",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0089",
+    "customer_name": "Arjun Kumar",
+    "email": "customer0089@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-06",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0090",
+    "customer_name": "Sneha Mehta",
+    "email": "customer0090@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-07",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0091",
+    "customer_name": "Aarav Joshi",
+    "email": "customer0091@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-08",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0092",
+    "customer_name": "Diya Sharma",
+    "email": "customer0092@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-09",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0093",
+    "customer_name": "Rohan Rao",
+    "email": "customer0093@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-10",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0094",
+    "customer_name": "Ananya Patel",
+    "email": "customer0094@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-11",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0095",
+    "customer_name": "Vikram Nair",
+    "email": "customer0095@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-12",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0096",
+    "customer_name": "Meera Singh",
+    "email": "customer0096@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-13",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0097",
+    "customer_name": "Kabir Iyer",
+    "email": "customer0097@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-14",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0098",
+    "customer_name": "Priya Kumar",
+    "email": "customer0098@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-15",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0099",
+    "customer_name": "Arjun Das",
+    "email": "customer0099@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-16",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0100",
+    "customer_name": "Sneha Joshi",
+    "email": "customer0100@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-17",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0101",
+    "customer_name": "Aarav Sharma",
+    "email": "customer0101@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-18",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0102",
+    "customer_name": "Diya Rao",
+    "email": "customer0102@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-19",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0103",
+    "customer_name": "Rohan Patel",
+    "email": "customer0103@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-20",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0104",
+    "customer_name": "Ananya Nair",
+    "email": "customer0104@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-21",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0105",
+    "customer_name": "Vikram Singh",
+    "email": "customer0105@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-22",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0106",
+    "customer_name": "Meera Iyer",
+    "email": "customer0106@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-23",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0107",
+    "customer_name": "Kabir Kumar",
+    "email": "customer0107@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-24",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0108",
+    "customer_name": "Priya Das",
+    "email": "customer0108@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-25",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0109",
+    "customer_name": "Arjun Mehta",
+    "email": "customer0109@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-26",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0110",
+    "customer_name": "Sneha Sharma",
+    "email": "customer0110@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-27",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0111",
+    "customer_name": "Aarav Rao",
+    "email": "customer0111@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-28",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0112",
+    "customer_name": "Diya Patel",
+    "email": "customer0112@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-01",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0113",
+    "customer_name": "Rohan Nair",
+    "email": "customer0113@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-02",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0114",
+    "customer_name": "Ananya Singh",
+    "email": "customer0114@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-03",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0115",
+    "customer_name": "Vikram Iyer",
+    "email": "customer0115@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-04",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0116",
+    "customer_name": "Meera Kumar",
+    "email": "customer0116@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-05",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0117",
+    "customer_name": "Kabir Das",
+    "email": "customer0117@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-06",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0118",
+    "customer_name": "Priya Mehta",
+    "email": "customer0118@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-07",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0119",
+    "customer_name": "Arjun Joshi",
+    "email": "customer0119@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-08",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0120",
+    "customer_name": "Sneha Rao",
+    "email": "customer0120@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-09",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0121",
+    "customer_name": "Aarav Patel",
+    "email": "customer0121@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-10",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0122",
+    "customer_name": "Diya Nair",
+    "email": "customer0122@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-11",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0123",
+    "customer_name": "Rohan Singh",
+    "email": "customer0123@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-12",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0124",
+    "customer_name": "Ananya Iyer",
+    "email": "customer0124@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-13",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0125",
+    "customer_name": "Vikram Kumar",
+    "email": "customer0125@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-14",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0126",
+    "customer_name": "Meera Das",
+    "email": "customer0126@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-15",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0127",
+    "customer_name": "Kabir Mehta",
+    "email": "customer0127@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-16",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0128",
+    "customer_name": "Priya Joshi",
+    "email": "customer0128@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-17",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0129",
+    "customer_name": "Arjun Sharma",
+    "email": "customer0129@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-18",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0130",
+    "customer_name": "Sneha Patel",
+    "email": "customer0130@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-19",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0131",
+    "customer_name": "Aarav Nair",
+    "email": "customer0131@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-20",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0132",
+    "customer_name": "Diya Singh",
+    "email": "customer0132@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-21",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0133",
+    "customer_name": "Rohan Iyer",
+    "email": "customer0133@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-22",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0134",
+    "customer_name": "Ananya Kumar",
+    "email": "customer0134@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-23",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0135",
+    "customer_name": "Vikram Das",
+    "email": "customer0135@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-24",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0136",
+    "customer_name": "Meera Mehta",
+    "email": "customer0136@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-25",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0137",
+    "customer_name": "Kabir Joshi",
+    "email": "customer0137@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-26",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0138",
+    "customer_name": "Priya Sharma",
+    "email": "customer0138@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-27",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0139",
+    "customer_name": "Arjun Rao",
+    "email": "customer0139@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-28",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0140",
+    "customer_name": "Sneha Nair",
+    "email": "customer0140@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-01",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0141",
+    "customer_name": "Aarav Singh",
+    "email": "customer0141@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-02",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0142",
+    "customer_name": "Diya Iyer",
+    "email": "customer0142@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-03",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0143",
+    "customer_name": "Rohan Kumar",
+    "email": "customer0143@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-04",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0144",
+    "customer_name": "Ananya Das",
+    "email": "customer0144@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-05",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0145",
+    "customer_name": "Vikram Mehta",
+    "email": "customer0145@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-06",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0146",
+    "customer_name": "Meera Joshi",
+    "email": "customer0146@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-07",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0147",
+    "customer_name": "Kabir Sharma",
+    "email": "customer0147@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-08",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0148",
+    "customer_name": "Priya Rao",
+    "email": "customer0148@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-09",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0149",
+    "customer_name": "Arjun Patel",
+    "email": "customer0149@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-10",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0150",
+    "customer_name": "Sneha Singh",
+    "email": "customer0150@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-11",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0151",
+    "customer_name": "Aarav Iyer",
+    "email": "customer0151@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-12",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0152",
+    "customer_name": "Diya Kumar",
+    "email": "customer0152@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-13",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0153",
+    "customer_name": "Rohan Das",
+    "email": "customer0153@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-14",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0154",
+    "customer_name": "Ananya Mehta",
+    "email": "customer0154@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-15",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0155",
+    "customer_name": "Vikram Joshi",
+    "email": "customer0155@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-16",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0156",
+    "customer_name": "Meera Sharma",
+    "email": "customer0156@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-17",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0157",
+    "customer_name": "Kabir Rao",
+    "email": "customer0157@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-18",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0158",
+    "customer_name": "Priya Patel",
+    "email": "customer0158@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-19",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0159",
+    "customer_name": "Arjun Nair",
+    "email": "customer0159@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-20",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0160",
+    "customer_name": "Sneha Iyer",
+    "email": "customer0160@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-21",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0161",
+    "customer_name": "Aarav Kumar",
+    "email": "customer0161@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-22",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0162",
+    "customer_name": "Diya Das",
+    "email": "customer0162@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-23",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0163",
+    "customer_name": "Rohan Mehta",
+    "email": "customer0163@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-24",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0164",
+    "customer_name": "Ananya Joshi",
+    "email": "customer0164@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-25",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0165",
+    "customer_name": "Vikram Sharma",
+    "email": "customer0165@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-26",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0166",
+    "customer_name": "Meera Rao",
+    "email": "customer0166@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-27",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0167",
+    "customer_name": "Kabir Patel",
+    "email": "customer0167@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-28",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0168",
+    "customer_name": "Priya Nair",
+    "email": "customer0168@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-01",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0169",
+    "customer_name": "Arjun Singh",
+    "email": "customer0169@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-02",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0170",
+    "customer_name": "Sneha Kumar",
+    "email": "customer0170@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-03",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0171",
+    "customer_name": "Aarav Das",
+    "email": "customer0171@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-04",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0172",
+    "customer_name": "Diya Mehta",
+    "email": "customer0172@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-05",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0173",
+    "customer_name": "Rohan Joshi",
+    "email": "customer0173@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-06",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0174",
+    "customer_name": "Ananya Sharma",
+    "email": "customer0174@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-07",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0175",
+    "customer_name": "Vikram Rao",
+    "email": "customer0175@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-08",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0176",
+    "customer_name": "Meera Patel",
+    "email": "customer0176@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-09",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0177",
+    "customer_name": "Kabir Nair",
+    "email": "customer0177@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-10",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0178",
+    "customer_name": "Priya Singh",
+    "email": "customer0178@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-11",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0179",
+    "customer_name": "Arjun Iyer",
+    "email": "customer0179@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-12",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0180",
+    "customer_name": "Sneha Das",
+    "email": "customer0180@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-13",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0181",
+    "customer_name": "Aarav Mehta",
+    "email": "customer0181@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-14",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0182",
+    "customer_name": "Diya Joshi",
+    "email": "customer0182@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-15",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0183",
+    "customer_name": "Rohan Sharma",
+    "email": "customer0183@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-16",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0184",
+    "customer_name": "Ananya Rao",
+    "email": "customer0184@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-17",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0185",
+    "customer_name": "Vikram Patel",
+    "email": "customer0185@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-18",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0186",
+    "customer_name": "Meera Nair",
+    "email": "customer0186@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-19",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0187",
+    "customer_name": "Kabir Singh",
+    "email": "customer0187@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-20",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0188",
+    "customer_name": "Priya Iyer",
+    "email": "customer0188@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-21",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0189",
+    "customer_name": "Arjun Kumar",
+    "email": "customer0189@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-22",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0190",
+    "customer_name": "Sneha Mehta",
+    "email": "customer0190@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-23",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0191",
+    "customer_name": "Aarav Joshi",
+    "email": "customer0191@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-24",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0192",
+    "customer_name": "Diya Sharma",
+    "email": "customer0192@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-25",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0193",
+    "customer_name": "Rohan Rao",
+    "email": "customer0193@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-26",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0194",
+    "customer_name": "Ananya Patel",
+    "email": "customer0194@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-27",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0195",
+    "customer_name": "Vikram Nair",
+    "email": "customer0195@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-28",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0196",
+    "customer_name": "Meera Singh",
+    "email": "customer0196@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-01",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0197",
+    "customer_name": "Kabir Iyer",
+    "email": "customer0197@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-02",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0198",
+    "customer_name": "Priya Kumar",
+    "email": "customer0198@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-03",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0199",
+    "customer_name": "Arjun Das",
+    "email": "customer0199@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-04",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0200",
+    "customer_name": "Sneha Joshi",
+    "email": "customer0200@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-05",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0201",
+    "customer_name": "Aarav Sharma",
+    "email": "customer0201@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-06",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0202",
+    "customer_name": "Diya Rao",
+    "email": "customer0202@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-07",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0203",
+    "customer_name": "Rohan Patel",
+    "email": "customer0203@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-08",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0204",
+    "customer_name": "Ananya Nair",
+    "email": "customer0204@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-09",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0205",
+    "customer_name": "Vikram Singh",
+    "email": "customer0205@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-10",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0206",
+    "customer_name": "Meera Iyer",
+    "email": "customer0206@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-11",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0207",
+    "customer_name": "Kabir Kumar",
+    "email": "customer0207@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-12",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0208",
+    "customer_name": "Priya Das",
+    "email": "customer0208@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-13",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0209",
+    "customer_name": "Arjun Mehta",
+    "email": "customer0209@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-14",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0210",
+    "customer_name": "Sneha Sharma",
+    "email": "customer0210@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-15",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0211",
+    "customer_name": "Aarav Rao",
+    "email": "customer0211@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-16",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0212",
+    "customer_name": "Diya Patel",
+    "email": "customer0212@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-17",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0213",
+    "customer_name": "Rohan Nair",
+    "email": "customer0213@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-18",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0214",
+    "customer_name": "Ananya Singh",
+    "email": "customer0214@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-19",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0215",
+    "customer_name": "Vikram Iyer",
+    "email": "customer0215@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-20",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0216",
+    "customer_name": "Meera Kumar",
+    "email": "customer0216@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-21",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0217",
+    "customer_name": "Kabir Das",
+    "email": "customer0217@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-22",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0218",
+    "customer_name": "Priya Mehta",
+    "email": "customer0218@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-23",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0219",
+    "customer_name": "Arjun Joshi",
+    "email": "customer0219@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-24",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0220",
+    "customer_name": "Sneha Rao",
+    "email": "customer0220@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-25",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0221",
+    "customer_name": "Aarav Patel",
+    "email": "customer0221@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-26",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0222",
+    "customer_name": "Diya Nair",
+    "email": "customer0222@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-27",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0223",
+    "customer_name": "Rohan Singh",
+    "email": "customer0223@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-28",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0224",
+    "customer_name": "Ananya Iyer",
+    "email": "customer0224@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-01",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0225",
+    "customer_name": "Vikram Kumar",
+    "email": "customer0225@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-02",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0226",
+    "customer_name": "Meera Das",
+    "email": "customer0226@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-03",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0227",
+    "customer_name": "Kabir Mehta",
+    "email": "customer0227@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-04",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0228",
+    "customer_name": "Priya Joshi",
+    "email": "customer0228@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-05",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0229",
+    "customer_name": "Arjun Sharma",
+    "email": "customer0229@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-06",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0230",
+    "customer_name": "Sneha Patel",
+    "email": "customer0230@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-07",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0231",
+    "customer_name": "Aarav Nair",
+    "email": "customer0231@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-08",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0232",
+    "customer_name": "Diya Singh",
+    "email": "customer0232@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-09",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0233",
+    "customer_name": "Rohan Iyer",
+    "email": "customer0233@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-10",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0234",
+    "customer_name": "Ananya Kumar",
+    "email": "customer0234@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-11",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0235",
+    "customer_name": "Vikram Das",
+    "email": "customer0235@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-12",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0236",
+    "customer_name": "Meera Mehta",
+    "email": "customer0236@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-13",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0237",
+    "customer_name": "Kabir Joshi",
+    "email": "customer0237@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-14",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0238",
+    "customer_name": "Priya Sharma",
+    "email": "customer0238@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-15",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0239",
+    "customer_name": "Arjun Rao",
+    "email": "customer0239@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-16",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0240",
+    "customer_name": "Sneha Nair",
+    "email": "customer0240@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-17",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0241",
+    "customer_name": "Aarav Singh",
+    "email": "customer0241@example.com",
+    "city": "Bengaluru",
+    "registration_date": "2024-01-18",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0242",
+    "customer_name": "Diya Iyer",
+    "email": "customer0242@example.com",
+    "city": "Chennai",
+    "registration_date": "2024-02-19",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0243",
+    "customer_name": "Rohan Kumar",
+    "email": "customer0243@example.com",
+    "city": "Hyderabad",
+    "registration_date": "2024-03-20",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0244",
+    "customer_name": "Ananya Das",
+    "email": "customer0244@example.com",
+    "city": "Mumbai",
+    "registration_date": "2024-04-21",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0245",
+    "customer_name": "Vikram Mehta",
+    "email": "customer0245@example.com",
+    "city": "Pune",
+    "registration_date": "2024-05-22",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0246",
+    "customer_name": "Meera Joshi",
+    "email": "customer0246@example.com",
+    "city": "Delhi",
+    "registration_date": "2024-06-23",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0247",
+    "customer_name": "Kabir Sharma",
+    "email": "customer0247@example.com",
+    "city": "Jaipur",
+    "registration_date": "2024-07-24",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0248",
+    "customer_name": "Priya Rao",
+    "email": "customer0248@example.com",
+    "city": "Kolkata",
+    "registration_date": "2024-08-25",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0249",
+    "customer_name": "Arjun Patel",
+    "email": "customer0249@example.com",
+    "city": "Mysuru",
+    "registration_date": "2024-09-26",
+    "customer_status": "Active"
+  },
+  {
+    "customer_id": "C0250",
+    "customer_name": "Sneha Singh",
+    "email": "customer0250@example.com",
+    "city": "Bhubaneswar",
+    "registration_date": "2024-10-27",
+    "customer_status": "Active"
+  }
+]
